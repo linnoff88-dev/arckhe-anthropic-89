@@ -1,15 +1,15 @@
 # Anthropic 89
 
-[![Anthropic 89 · Auditoria de agentes](guia/assets/banner.jpg)](https://inematds.github.io/anthropic-89/guia/)
+[![Anthropic 89 · Auditoria de agentes](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-anthropic-89/guia/)
 
-[Guia em português](https://inematds.github.io/anthropic-89/guia/) · [English](README.en.md) · [Español](README.es.md) · [Playbook](PLAYBOOK.md)
+[Guia em português](https://linnoff88-dev.github.io/arckhe-anthropic-89/guia/) · [English](README.en.md) · [Español](README.es.md) · [Playbook](PLAYBOOK.md)
 
 ## O que é
 
-Um kit independente do INEMA para encontrar regras que fazem agentes trabalhar em dobro. Parte de um experimento da Anthropic: obrigar um segundo modelo a conferir cada chamada elevou o custo por tíquete em 89%, com a mesma acurácia observada. O kit ensina a investigar a própria configuração, preservar controles e testar uma mudança por vez.
+Um kit independente do ARCKHÉ AI para encontrar regras que fazem agentes trabalhar em dobro. Parte de um experimento da Anthropic: obrigar um segundo modelo a conferir cada chamada elevou o custo por tíquete em 89%, com a mesma acurácia observada. O kit ensina a investigar a própria configuração, preservar controles e testar uma mudança por vez.
 
 - [Dicas, fontes e pedido de auditoria](DICAS.md)
-- [Auditoria de leitura do ambiente INEMA](AUDITORIA.md)
+- [Auditoria de leitura do ambiente ARCKHÉ AI](AUDITORIA.md)
 - [Planilha em branco](kit/comparacao.csv) e [exemplo sintético](exemplos/comparacao.csv)
 - [Artigo da Anthropic de 8 de dezembro de 2026](https://claude.dev/blog/unhobbling-agent-harnesses/)
 

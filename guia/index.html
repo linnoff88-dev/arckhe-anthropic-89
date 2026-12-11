@@ -1,28 +1,29 @@
 <!doctype html>
 <html lang="pt-BR"><head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Anthropic 89 — A regra que encareceu o agente em 89% · INEMA.CLUB</title><meta name="description" content="A regra que encareceu o agente em 89%">
-<link rel="canonical" href="https://inematds.github.io/anthropic-89/guia/">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/anthropic-89/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/anthropic-89/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/anthropic-89/guia/es/">
-<meta property="og:image" content="https://inematds.github.io/anthropic-89/guia/assets/banner.jpg">
+<title>Anthropic 89 — A regra que encareceu o agente em 89% · ARCKHÉ AI</title><meta name="description" content="A regra que encareceu o agente em 89%">
+<link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-anthropic-89/guia/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-anthropic-89/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-anthropic-89/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-anthropic-89/guia/es/">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-anthropic-89/guia/assets/banner.jpg">
 <style>
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -33,7 +34,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -47,7 +48,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -60,11 +61,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -233,7 +234,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -286,7 +287,7 @@ main .sec-label{font-family:Sora,system-ui;font-size:clamp(1rem,2.1vw,1.35rem);f
 </style>
 </head><body>
 <div class="topo"><div class="wrap">
-  <span class="marca"><a class="logo" href="#top">Anthropic 89</a><span class="sep" aria-hidden="true">|</span><a class="inema" href="https://inema.club">INEMA.CLUB</a> <a class="pro" href="https://inema.pro" style="color:var(--pro)">PRO</a></span>
+  <span class="marca"><a class="logo" href="#top">Anthropic 89</a><span class="sep" aria-hidden="true">|</span><a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-anthropic-89">ARCKHÉ AI</a> <a class="pro" href="https://arckhe.pro" style="color:var(--pro)">PRO</a></span>
   <nav class="menu" aria-label="Seções"><a href="#jeitos">Dicas</a><a href="#comecar">Na prática</a><a href="#video">Vídeo</a><a href="#prova">Medido</a></nav>
   <span class="lang" aria-label="Idioma"><a class="on" aria-current="page" href="./">PT</a><a href="./en/">EN</a><a href="./es/">ES</a></span>
 </div></div>
@@ -295,7 +296,7 @@ main .sec-label{font-family:Sora,system-ui;font-size:clamp(1rem,2.1vw,1.35rem);f
 <span class="manchete"><span class="l">A Anthropic testou.</span> <span class="l">O custo subiu 89%.</span> <span class="l"><em>Audite as suas regras.</em></span></span></h1>
 <p class="lead">A Anthropic testou um agente de atendimento com revisão obrigatória a cada chamada. O tíquete ficou 89% mais caro com a mesma acurácia observada. Abra o kit para identificar regras parecidas no seu agente e testar o que vale mudar.</p></div>
 <figure class="f2"><img src="assets/banner.jpg" width="1400" height="788" alt="Anthropic 89: uma regra, 89% a mais de custo"></figure>
-<div class="h-bot"><div class="cta"><a class="btn" href="#comecar">Copiar o pedido e começar</a><a class="btn ghost" href="#prova">Ver o que a Anthropic mediu</a></div><ul class="fatos"><li>Kit gratuito do INEMA</li><li>Auditoria em leitura</li><li>89% a mais no teste de revisão</li></ul></div>
+<div class="h-bot"><div class="cta"><a class="btn" href="#comecar">Copiar o pedido e começar</a><a class="btn ghost" href="#prova">Ver o que a Anthropic mediu</a></div><ul class="fatos"><li>Kit gratuito do ARCKHÉ AI</li><li>Auditoria em leitura</li><li>89% a mais no teste de revisão</li></ul></div>
 <figure class="f1"><img src="assets/hero.jpg" width="1400" height="788" alt="Dois leitores ópticos examinam o mesmo recibo"></figure>
 </div></header>
 <main>
@@ -319,17 +320,17 @@ main .sec-label{font-family:Sora,system-ui;font-size:clamp(1rem,2.1vw,1.35rem);f
 <section id="precisa"><div class="wrap"><div class="col"><p class="sec-label">Antes de começar</p><h2>Uma tarefa que você consegue conferir</h2><p>Escolha um trabalho representativo, as instruções que ele usa e um critério de qualidade. Para medir consumo, use o indicador que seu ambiente fornece e mantenha a mesma unidade nas duas versões.</p></div></div></section>
 <section id="comecar"><div class="wrap"><div class="col"><p class="sec-label">Na prática</p><h2>Copie o pedido de auditoria</h2><p>Abra seu agente no projeto, cole o pedido e comece por uma regra de baixo risco.</p>
 <div class="pedido"><p id="pedidoTxt">Audite este projeto em modo somente leitura. Encontre regras que forçam revisão a cada chamada, consultas repetidas, passos rígidos, ferramentas redundantes, delegação obrigatória ou limites mal calibrados. Para cada suspeita, cite arquivo e linha, diga o que a regra protege, proponha uma mudança reversível e defina como medir qualidade e consumo no mesmo trabalho. Preserve permissões, confirmações e testes de aceite. Separe evidência de hipótese. Entregue o relatório sem editar arquivos.</p><button class="btn" id="copiar" type="button">Copiar pedido</button><span id="aviso" role="status"></span></div>
-<p><a href="https://github.com/inematds/anthropic-89/blob/main/README.md">Abrir o kit</a> · <a href="https://github.com/inematds/anthropic-89/blob/main/PLAYBOOK.md">Construir do zero em português</a> · <a href="https://github.com/inematds/anthropic-89/blob/main/DICAS.md">Ver as dicas completas em português</a></p></div></div></section>
+<p><a href="https://github.com/linnoff88-dev/arckhe-anthropic-89/blob/main/README.md">Abrir o kit</a> · <a href="https://github.com/linnoff88-dev/arckhe-anthropic-89/blob/main/PLAYBOOK.md">Construir do zero em português</a> · <a href="https://github.com/linnoff88-dev/arckhe-anthropic-89/blob/main/DICAS.md">Ver as dicas completas em português</a></p></div></div></section>
 <section id="video"><div class="wrap"><div class="col"><p class="sec-label">Vídeos</p><h2>Como auditar seu agente</h2><!-- VIDEO: inserir o explicativo publicado --><figure id="video-previa"><img src="assets/banner.jpg" loading="lazy" width="1400" height="788" alt="Prévia do vídeo Anthropic 89"></figure><p>Em breve: estudo e auditoria na prática.</p></div></div></section>
 <section id="prova"><div class="wrap"><div class="col"><p class="sec-label">Medido</p><h2>De 1,81¢ para 3,42¢ por tíquete</h2><p><strong>+89% de custo sobre a base.</strong> A Anthropic colocou um segundo modelo para revisar cada chamada em um teste de atendimento. A acurácia observada ficou igual. Da versão cara para a base, a diferença é de cerca de 47% a menos. <a href="https://claude.dev/blog/unhobbling-agent-harnesses/">Artigo da Anthropic, 8 de dezembro de 2026</a>.</p>
-<p><strong>71.874 bytes em cinco arquivos.</strong> Na auditoria do ambiente INEMA, a política de revisão do resultado apareceu nas duas camadas globais de instrução. O estudo da Anthropic avaliou revisão por chamada. O efeito da duplicação local ainda precisa de medição. <a href="https://github.com/inematds/anthropic-89/blob/main/AUDITORIA.md">Relatório em português</a>.</p></div></div></section>
+<p><strong>71.874 bytes em cinco arquivos.</strong> Na auditoria do ambiente ARCKHÉ AI, a política de revisão do resultado apareceu nas duas camadas globais de instrução. O estudo da Anthropic avaliou revisão por chamada. O efeito da duplicação local ainda precisa de medição. <a href="https://github.com/linnoff88-dev/arckhe-anthropic-89/blob/main/AUDITORIA.md">Relatório em português</a>.</p></div></div></section>
 <section id="perguntas"><div class="wrap"><div class="col"><p class="sec-label">Perguntas</p><h2>Antes de editar</h2>
 <details><summary>Os 89% valem para minha assinatura?</summary><p>O estudo publicou custo por tíquete no experimento. Para o seu plano, registre a métrica disponível para as mesmas tarefas e calcule a diferença que você observou.</p></details>
 <details><summary>O kit muda minhas regras?</summary><p>O inventário lê os arquivos que você indicar e lista linhas para investigar. Você decide o que testar em uma cópia.</p></details>
 <details><summary>Quando a regra candidata vale a pena?</summary><p>Quando ela mantém o critério de aceite e as travas exigidas, e reduz o consumo ou o tempo por entrega aprovada.</p></details></div></div></section>
-<section class="fecho"><div class="wrap"><h2>Qual regra você testaria primeiro?</h2><p>Kit grátis no <a href="https://inema.club">inema.club</a>, direto na internet.</p><div class="cta"><a class="btn" href="#comecar">Copiar o pedido</a></div></div></section>
+<section class="fecho"><div class="wrap"><h2>Qual regra você testaria primeiro?</h2><p>Kit grátis no <a href="https://linnoff88-dev.github.io/arckhe-anthropic-89">arckhe</a>, direto na internet.</p><div class="cta"><a class="btn" href="#comecar">Copiar o pedido</a></div></div></section>
 </main>
-<footer><div class="wrap"><nav aria-label="Rodapé"><span>Anthropic 89 · INEMA</span><a class="inema" href="https://inema.club">INEMA.CLUB</a><a href="https://github.com/inematds/anthropic-89">GitHub</a></nav><button class="tema" id="tema" type="button">Tema claro</button></div></footer>
+<footer><div class="wrap"><nav aria-label="Rodapé"><span>Anthropic 89 · ARCKHÉ AI</span><a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-anthropic-89">ARCKHÉ AI</a><a href="https://github.com/linnoff88-dev/arckhe-anthropic-89">GitHub</a></nav><button class="tema" id="tema" type="button">Tema claro</button></div></footer>
 <script>
 const theme = document.getElementById('tema');
 const themeKey = 'anthropic-89-theme';

@@ -1,15 +1,15 @@
 # Anthropic 89
 
-[![Anthropic 89 · Agent Auditing](guia/assets/banner-en.jpg)](https://inematds.github.io/anthropic-89/guia/en/)
+[![Anthropic 89 · Agent Auditing](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-anthropic-89/guia/en/)
 
-[English guide](https://inematds.github.io/anthropic-89/guia/en/) · [Português](README.md) · [English](README.en.md) · [Español](README.es.md) · [Playbook (in Portuguese)](PLAYBOOK.md)
+[English guide](https://linnoff88-dev.github.io/arckhe-anthropic-89/guia/en/) · [Português](README.md) · [English](README.en.md) · [Español](README.es.md) · [Playbook (in Portuguese)](PLAYBOOK.md)
 
 ## What it is
 
-An independent toolkit from INEMA for finding rules that make agents do the same work twice. It builds on an Anthropic experiment in which requiring a second model to check every call increased the cost per ticket by 89% while observed accuracy stayed the same. The toolkit shows you how to audit your own setup, preserve controls, and test one change at a time.
+An independent toolkit from ARCKHÉ AI for finding rules that make agents do the same work twice. It builds on an Anthropic experiment in which requiring a second model to check every call increased the cost per ticket by 89% while observed accuracy stayed the same. The toolkit shows you how to audit your own setup, preserve controls, and test one change at a time.
 
 - [Tips, sources, and audit prompt (in Portuguese)](DICAS.md)
-- [Read-only audit of the INEMA environment (in Portuguese)](AUDITORIA.md)
+- [Read-only audit of the ARCKHÉ AI environment (in Portuguese)](AUDITORIA.md)
 - [Blank spreadsheet](kit/comparacao.csv) and [synthetic example](exemplos/comparacao.csv)
 - [Anthropic article from December 8, 2026](https://claude.dev/blog/unhobbling-agent-harnesses/)
 

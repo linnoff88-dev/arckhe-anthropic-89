@@ -1,4 +1,4 @@
-# Auditoria de leitura do ambiente INEMA
+# Auditoria de leitura do ambiente ARCKHÉ AI
 
 O kit inventariou cinco arquivos de instruções e memória acessíveis à sessão. Esta tabela divulga volumes e funções.
 
@@ -23,4 +23,4 @@ A sessão também recebeu saídas de descoberta truncadas quando várias leitura
 
 São tamanhos em disco e observações de leitura. Consumo da sessão, economia de assinatura e efeito de uma configuração candidata exigem um A/B. O inventário só lê arquivos. A auditoria de referência de **Prompt sem Desperdício** também registrou uma execução anterior do comando de diagnóstico do Claude Code.
 
-[Projeto de referência e auditoria anterior](https://inematds.github.io/prompt-sem-desperdicio/guia/)
+[Projeto de referência e auditoria anterior](https://linnoff88-dev.github.io/arckhe-anthropic-89/guia/)

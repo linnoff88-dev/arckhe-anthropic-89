@@ -1,15 +1,15 @@
 # Anthropic 89
 
-[![Anthropic 89 · Auditoría de agentes](guia/assets/banner-es.jpg)](https://inematds.github.io/anthropic-89/guia/es/)
+[![Anthropic 89 · Auditoría de agentes](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-anthropic-89/guia/es/)
 
-[Guía en español](https://inematds.github.io/anthropic-89/guia/es/) · [Português](README.md) · [English](README.en.md) · [Español](README.es.md) · [Manual de implementación (en portugués)](PLAYBOOK.md)
+[Guía en español](https://linnoff88-dev.github.io/arckhe-anthropic-89/guia/es/) · [Português](README.md) · [English](README.en.md) · [Español](README.es.md) · [Manual de implementación (en portugués)](PLAYBOOK.md)
 
 ## Qué es
 
-Un kit independiente de INEMA para detectar reglas que hacen que los agentes trabajen el doble. Parte de un experimento de Anthropic en el que exigir que un segundo modelo verificara cada llamada elevó el costo por ticket un 89 %, con la misma precisión observada. El kit enseña a investigar tu propia configuración, conservar los controles y probar un cambio a la vez.
+Un kit independiente de ARCKHÉ AI para detectar reglas que hacen que los agentes trabajen el doble. Parte de un experimento de Anthropic en el que exigir que un segundo modelo verificara cada llamada elevó el costo por ticket un 89 %, con la misma precisión observada. El kit enseña a investigar tu propia configuración, conservar los controles y probar un cambio a la vez.
 
 - [Consejos, fuentes y solicitud de auditoría (en portugués)](DICAS.md)
-- [Auditoría de lectura del entorno INEMA (en portugués)](AUDITORIA.md)
+- [Auditoría de lectura del entorno ARCKHÉ AI (en portugués)](AUDITORIA.md)
 - [Hoja de cálculo en blanco](kit/comparacao.csv) y [ejemplo sintético](exemplos/comparacao.csv)
 - [Artículo de Anthropic del 8 de diciembre de 2026 (en inglés)](https://claude.dev/blog/unhobbling-agent-harnesses/)
 
